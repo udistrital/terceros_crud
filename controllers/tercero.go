@@ -230,7 +230,7 @@ func (c *TerceroController) GetAllTrTerceroIdentificacion() {
 }
 
 // GetTrIdentificacionTercero ...
-// @Title GetAllTrTerceroIdentificacion
+// @Title GetTrIdentificacionTercero
 // @Description Consulta en las tablas tercero y datos_identificacion el tercero indicado
 // @Param	id	path	string	true	"tercero_id que se consulta"
 // @Success 200 {object} models.DatosIdentificacionTercero

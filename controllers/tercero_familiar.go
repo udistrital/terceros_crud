@@ -61,7 +61,7 @@ func (c *TerceroFamiliarController) Post() {
 // PostInformacionFamiliar ...
 // @Title PostInformacionFamiliar
 // @Description create PostInformacionFamiliar
-// @Param	body		body 	models.PostInformacionFamiliar	true		"body for PostInformacionFamiliar content"
+// @Param	body		body 	models.TrPostInformacionFamiliar	true		"body for PostInformacionFamiliar content"
 // @Success 201 {int} models.TrPostInformacionFamiliar
 // @Failure 400 the request contains incorrect syntax
 // @router /informacion_familiar [post]
