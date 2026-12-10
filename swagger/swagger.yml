@@ -1,8 +1,9 @@
 swagger: "2.0"
 info:
-  title: beego Test API
-  description: beego has a very cool tools to autogenerate documents for your API
-  version: 1.0.0
+  title: Terceros
+  description: |
+    API CRUD de terceros
+  version: v1
   termsOfService: http://beego.me/
   contact:
     email: astaxie@gmail.com
@@ -15,7 +16,9 @@ paths:
     get:
       tags:
       - datos_identificacion
-      description: get DatosIdentificacion
+      description: |-
+        get DatosIdentificacion
+        <br>
       operationId: DatosIdentificacionController.Get All
       parameters:
       - in: query
@@ -53,7 +56,9 @@ paths:
     post:
       tags:
       - datos_identificacion
-      description: create DatosIdentificacion
+      description: |-
+        create DatosIdentificacion
+        <br>
       operationId: DatosIdentificacionController.Post
       parameters:
       - in: body
@@ -71,7 +76,9 @@ paths:
     get:
       tags:
       - datos_identificacion
-      description: get DatosIdentificacion by id
+      description: |-
+        get DatosIdentificacion by id
+        <br>
       operationId: DatosIdentificacionController.Get One
       parameters:
       - in: path
@@ -89,7 +96,9 @@ paths:
     put:
       tags:
       - datos_identificacion
-      description: update the DatosIdentificacion
+      description: |-
+        update the DatosIdentificacion
+        <br>
       operationId: DatosIdentificacionController.Put
       parameters:
       - in: path
@@ -113,7 +122,9 @@ paths:
     delete:
       tags:
       - datos_identificacion
-      description: delete the DatosIdentificacion
+      description: |-
+        delete the DatosIdentificacion
+        <br>
       operationId: DatosIdentificacionController.Delete
       parameters:
       - in: path
@@ -130,7 +141,9 @@ paths:
     get:
       tags:
       - grupo_info_complementaria
-      description: get GrupoInfoComplementaria
+      description: |-
+        get GrupoInfoComplementaria
+        <br>
       operationId: GrupoInfoComplementariaController.Get All
       parameters:
       - in: query
@@ -168,7 +181,9 @@ paths:
     post:
       tags:
       - grupo_info_complementaria
-      description: create GrupoInfoComplementaria
+      description: |-
+        create GrupoInfoComplementaria
+        <br>
       operationId: GrupoInfoComplementariaController.Post
       parameters:
       - in: body
@@ -186,7 +201,9 @@ paths:
     get:
       tags:
       - grupo_info_complementaria
-      description: get GrupoInfoComplementaria by id
+      description: |-
+        get GrupoInfoComplementaria by id
+        <br>
       operationId: GrupoInfoComplementariaController.Get One
       parameters:
       - in: path
@@ -204,7 +221,9 @@ paths:
     put:
       tags:
       - grupo_info_complementaria
-      description: update the GrupoInfoComplementaria
+      description: |-
+        update the GrupoInfoComplementaria
+        <br>
       operationId: GrupoInfoComplementariaController.Put
       parameters:
       - in: path
@@ -228,7 +247,9 @@ paths:
     delete:
       tags:
       - grupo_info_complementaria
-      description: delete the GrupoInfoComplementaria
+      description: |-
+        delete the GrupoInfoComplementaria
+        <br>
       operationId: GrupoInfoComplementariaController.Delete
       parameters:
       - in: path
@@ -245,7 +266,9 @@ paths:
     get:
       tags:
       - info_complementaria
-      description: get InfoComplementaria
+      description: |-
+        get InfoComplementaria
+        <br>
       operationId: InfoComplementariaController.Get All
       parameters:
       - in: query
@@ -283,7 +306,9 @@ paths:
     post:
       tags:
       - info_complementaria
-      description: create InfoComplementaria
+      description: |-
+        create InfoComplementaria
+        <br>
       operationId: InfoComplementariaController.Post
       parameters:
       - in: body
@@ -301,7 +326,9 @@ paths:
     get:
       tags:
       - info_complementaria
-      description: get InfoComplementaria by id
+      description: |-
+        get InfoComplementaria by id
+        <br>
       operationId: InfoComplementariaController.Get One
       parameters:
       - in: path
@@ -319,7 +346,9 @@ paths:
     put:
       tags:
       - info_complementaria
-      description: update the InfoComplementaria
+      description: |-
+        update the InfoComplementaria
+        <br>
       operationId: InfoComplementariaController.Put
       parameters:
       - in: path
@@ -343,7 +372,9 @@ paths:
     delete:
       tags:
       - info_complementaria
-      description: delete the InfoComplementaria
+      description: |-
+        delete the InfoComplementaria
+        <br>
       operationId: InfoComplementariaController.Delete
       parameters:
       - in: path
@@ -360,7 +391,9 @@ paths:
     get:
       tags:
       - info_complementaria_tercero
-      description: get InfoComplementariaTercero
+      description: |-
+        get InfoComplementariaTercero
+        <br>
       operationId: InfoComplementariaTerceroController.Get All
       parameters:
       - in: query
@@ -398,7 +431,9 @@ paths:
     post:
       tags:
       - info_complementaria_tercero
-      description: create InfoComplementariaTercero
+      description: |-
+        create InfoComplementariaTercero
+        <br>
       operationId: InfoComplementariaTerceroController.Post
       parameters:
       - in: body
@@ -416,7 +451,9 @@ paths:
     get:
       tags:
       - info_complementaria_tercero
-      description: get InfoComplementariaTercero by id
+      description: |-
+        get InfoComplementariaTercero by id
+        <br>
       operationId: InfoComplementariaTerceroController.Get One
       parameters:
       - in: path
@@ -434,7 +471,9 @@ paths:
     put:
       tags:
       - info_complementaria_tercero
-      description: update the InfoComplementariaTercero
+      description: |-
+        update the InfoComplementariaTercero
+        <br>
       operationId: InfoComplementariaTerceroController.Put
       parameters:
       - in: path
@@ -458,7 +497,9 @@ paths:
     delete:
       tags:
       - info_complementaria_tercero
-      description: delete the InfoComplementariaTercero
+      description: |-
+        delete the InfoComplementariaTercero
+        <br>
       operationId: InfoComplementariaTerceroController.Delete
       parameters:
       - in: path
@@ -475,7 +516,9 @@ paths:
     post:
       tags:
       - info_complementaria_tercero
-      description: create InfoComplementariaTercero Padre
+      description: |-
+        create InfoComplementariaTercero Padre
+        <br>
       operationId: InfoComplementariaTerceroController.PostPadre
       parameters:
       - in: body
@@ -493,7 +536,9 @@ paths:
     get:
       tags:
       - seguridad_social_tercero
-      description: get SeguridadSocialTercero
+      description: |-
+        get SeguridadSocialTercero
+        <br>
       operationId: SeguridadSocialTerceroController.Get All
       parameters:
       - in: query
@@ -531,7 +576,9 @@ paths:
     post:
       tags:
       - seguridad_social_tercero
-      description: create SeguridadSocialTercero
+      description: |-
+        create SeguridadSocialTercero
+        <br>
       operationId: SeguridadSocialTerceroController.Post
       parameters:
       - in: body
@@ -549,7 +596,9 @@ paths:
     get:
       tags:
       - seguridad_social_tercero
-      description: get SeguridadSocialTercero by id
+      description: |-
+        get SeguridadSocialTercero by id
+        <br>
       operationId: SeguridadSocialTerceroController.Get One
       parameters:
       - in: path
@@ -567,7 +616,9 @@ paths:
     put:
       tags:
       - seguridad_social_tercero
-      description: update the SeguridadSocialTercero
+      description: |-
+        update the SeguridadSocialTercero
+        <br>
       operationId: SeguridadSocialTerceroController.Put
       parameters:
       - in: path
@@ -591,7 +642,9 @@ paths:
     delete:
       tags:
       - seguridad_social_tercero
-      description: delete the SeguridadSocialTercero
+      description: |-
+        delete the SeguridadSocialTercero
+        <br>
       operationId: SeguridadSocialTerceroController.Delete
       parameters:
       - in: path
@@ -608,7 +661,9 @@ paths:
     get:
       tags:
       - tercero
-      description: get Tercero
+      description: |-
+        get Tercero
+        <br>
       operationId: TerceroController.Get All
       parameters:
       - in: query
@@ -646,7 +701,9 @@ paths:
     post:
       tags:
       - tercero
-      description: create Tercero
+      description: |-
+        create Tercero
+        <br>
       operationId: TerceroController.Post
       parameters:
       - in: body
@@ -664,7 +721,9 @@ paths:
     get:
       tags:
       - tercero
-      description: get Tercero by id
+      description: |-
+        get Tercero by id
+        <br>
       operationId: TerceroController.Get One
       parameters:
       - in: path
@@ -682,7 +741,9 @@ paths:
     put:
       tags:
       - tercero
-      description: update the Tercero
+      description: |-
+        update the Tercero
+        <br>
       operationId: TerceroController.Put
       parameters:
       - in: path
@@ -706,7 +767,9 @@ paths:
     delete:
       tags:
       - tercero
-      description: delete the Tercero
+      description: |-
+        delete the Tercero
+        <br>
       operationId: TerceroController.Delete
       parameters:
       - in: path
@@ -723,8 +786,9 @@ paths:
     get:
       tags:
       - tercero
-      description: Consulta en las tablas tercero y datos_identificacion el string
-        suministrado
+      description: |-
+        Consulta en las tablas tercero y datos_identificacion el string suministrado
+        <br>
       operationId: TerceroController.GetAllTrTerceroIdentificacion
       parameters:
       - in: query
@@ -750,9 +814,10 @@ paths:
     get:
       tags:
       - tercero
-      description: Consulta en las tablas tercero y datos_identificacion el tercero
-        indicado
-      operationId: TerceroController.GetAllTrTerceroIdentificacion
+      description: |-
+        Consulta en las tablas tercero y datos_identificacion el tercero indicado
+        <br>
+      operationId: TerceroController.GetTrIdentificacionTercero
       parameters:
       - in: path
         name: id
@@ -770,7 +835,9 @@ paths:
     get:
       tags:
       - tercero_familiar
-      description: get TerceroFamiliar
+      description: |-
+        get TerceroFamiliar
+        <br>
       operationId: TerceroFamiliarController.Get All
       parameters:
       - in: query
@@ -808,7 +875,9 @@ paths:
     post:
       tags:
       - tercero_familiar
-      description: create TerceroFamiliar
+      description: |-
+        create TerceroFamiliar
+        <br>
       operationId: TerceroFamiliarController.Post
       parameters:
       - in: body
@@ -826,7 +895,9 @@ paths:
     get:
       tags:
       - tercero_familiar
-      description: get TerceroFamiliar by id
+      description: |-
+        get TerceroFamiliar by id
+        <br>
       operationId: TerceroFamiliarController.Get One
       parameters:
       - in: path
@@ -844,7 +915,9 @@ paths:
     put:
       tags:
       - tercero_familiar
-      description: update the TerceroFamiliar
+      description: |-
+        update the TerceroFamiliar
+        <br>
       operationId: TerceroFamiliarController.Put
       parameters:
       - in: path
@@ -868,7 +941,9 @@ paths:
     delete:
       tags:
       - tercero_familiar
-      description: delete the TerceroFamiliar
+      description: |-
+        delete the TerceroFamiliar
+        <br>
       operationId: TerceroFamiliarController.Delete
       parameters:
       - in: path
@@ -885,7 +960,9 @@ paths:
     post:
       tags:
       - tercero_familiar
-      description: create PostInformacionFamiliar
+      description: |-
+        create PostInformacionFamiliar
+        <br>
       operationId: TerceroFamiliarController.PostInformacionFamiliar
       parameters:
       - in: body
@@ -893,7 +970,7 @@ paths:
         description: body for PostInformacionFamiliar content
         required: true
         schema:
-          $ref: '#/definitions/models.PostInformacionFamiliar'
+          $ref: '#/definitions/models.TrPostInformacionFamiliar'
       responses:
         "201":
           description: '{int} models.TrPostInformacionFamiliar'
@@ -903,7 +980,9 @@ paths:
     get:
       tags:
       - tercero_tipo_tercero
-      description: get TerceroTipoTercero
+      description: |-
+        get TerceroTipoTercero
+        <br>
       operationId: TerceroTipoTerceroController.Get All
       parameters:
       - in: query
@@ -941,7 +1020,9 @@ paths:
     post:
       tags:
       - tercero_tipo_tercero
-      description: create TerceroTipoTercero
+      description: |-
+        create TerceroTipoTercero
+        <br>
       operationId: TerceroTipoTerceroController.Post
       parameters:
       - in: body
@@ -959,7 +1040,9 @@ paths:
     get:
       tags:
       - tercero_tipo_tercero
-      description: get TerceroTipoTercero by id
+      description: |-
+        get TerceroTipoTercero by id
+        <br>
       operationId: TerceroTipoTerceroController.Get One
       parameters:
       - in: path
@@ -977,7 +1060,9 @@ paths:
     put:
       tags:
       - tercero_tipo_tercero
-      description: update the TerceroTipoTercero
+      description: |-
+        update the TerceroTipoTercero
+        <br>
       operationId: TerceroTipoTerceroController.Put
       parameters:
       - in: path
@@ -1001,7 +1086,9 @@ paths:
     delete:
       tags:
       - tercero_tipo_tercero
-      description: delete the TerceroTipoTercero
+      description: |-
+        delete the TerceroTipoTercero
+        <br>
       operationId: TerceroTipoTerceroController.Delete
       parameters:
       - in: path
@@ -1018,7 +1105,9 @@ paths:
     get:
       tags:
       - tipo_contribuyente
-      description: get TipoContribuyente
+      description: |-
+        get TipoContribuyente
+        <br>
       operationId: TipoContribuyenteController.Get All
       parameters:
       - in: query
@@ -1056,7 +1145,9 @@ paths:
     post:
       tags:
       - tipo_contribuyente
-      description: create TipoContribuyente
+      description: |-
+        create TipoContribuyente
+        <br>
       operationId: TipoContribuyenteController.Post
       parameters:
       - in: body
@@ -1074,7 +1165,9 @@ paths:
     get:
       tags:
       - tipo_contribuyente
-      description: get TipoContribuyente by id
+      description: |-
+        get TipoContribuyente by id
+        <br>
       operationId: TipoContribuyenteController.Get One
       parameters:
       - in: path
@@ -1092,7 +1185,9 @@ paths:
     put:
       tags:
       - tipo_contribuyente
-      description: update the TipoContribuyente
+      description: |-
+        update the TipoContribuyente
+        <br>
       operationId: TipoContribuyenteController.Put
       parameters:
       - in: path
@@ -1116,7 +1211,9 @@ paths:
     delete:
       tags:
       - tipo_contribuyente
-      description: delete the TipoContribuyente
+      description: |-
+        delete the TipoContribuyente
+        <br>
       operationId: TipoContribuyenteController.Delete
       parameters:
       - in: path
@@ -1133,7 +1230,9 @@ paths:
     get:
       tags:
       - tipo_documento
-      description: get TipoDocumento
+      description: |-
+        get TipoDocumento
+        <br>
       operationId: TipoDocumentoController.Get All
       parameters:
       - in: query
@@ -1171,7 +1270,9 @@ paths:
     post:
       tags:
       - tipo_documento
-      description: create TipoDocumento
+      description: |-
+        create TipoDocumento
+        <br>
       operationId: TipoDocumentoController.Post
       parameters:
       - in: body
@@ -1189,7 +1290,9 @@ paths:
     get:
       tags:
       - tipo_documento
-      description: get TipoDocumento by id
+      description: |-
+        get TipoDocumento by id
+        <br>
       operationId: TipoDocumentoController.Get One
       parameters:
       - in: path
@@ -1207,7 +1310,9 @@ paths:
     put:
       tags:
       - tipo_documento
-      description: update the TipoDocumento
+      description: |-
+        update the TipoDocumento
+        <br>
       operationId: TipoDocumentoController.Put
       parameters:
       - in: path
@@ -1231,7 +1336,9 @@ paths:
     delete:
       tags:
       - tipo_documento
-      description: delete the TipoDocumento
+      description: |-
+        delete the TipoDocumento
+        <br>
       operationId: TipoDocumentoController.Delete
       parameters:
       - in: path
@@ -1248,7 +1355,9 @@ paths:
     get:
       tags:
       - tipo_parentesco
-      description: get TipoParentesco
+      description: |-
+        get TipoParentesco
+        <br>
       operationId: TipoParentescoController.Get All
       parameters:
       - in: query
@@ -1286,7 +1395,9 @@ paths:
     post:
       tags:
       - tipo_parentesco
-      description: create TipoParentesco
+      description: |-
+        create TipoParentesco
+        <br>
       operationId: TipoParentescoController.Post
       parameters:
       - in: body
@@ -1304,7 +1415,9 @@ paths:
     get:
       tags:
       - tipo_parentesco
-      description: get TipoParentesco by id
+      description: |-
+        get TipoParentesco by id
+        <br>
       operationId: TipoParentescoController.Get One
       parameters:
       - in: path
@@ -1322,7 +1435,9 @@ paths:
     put:
       tags:
       - tipo_parentesco
-      description: update the TipoParentesco
+      description: |-
+        update the TipoParentesco
+        <br>
       operationId: TipoParentescoController.Put
       parameters:
       - in: path
@@ -1346,7 +1461,9 @@ paths:
     delete:
       tags:
       - tipo_parentesco
-      description: delete the TipoParentesco
+      description: |-
+        delete the TipoParentesco
+        <br>
       operationId: TipoParentescoController.Delete
       parameters:
       - in: path
@@ -1363,7 +1480,9 @@ paths:
     get:
       tags:
       - tipo_tercero
-      description: get TipoTercero
+      description: |-
+        get TipoTercero
+        <br>
       operationId: TipoTerceroController.Get All
       parameters:
       - in: query
@@ -1401,7 +1520,9 @@ paths:
     post:
       tags:
       - tipo_tercero
-      description: create TipoTercero
+      description: |-
+        create TipoTercero
+        <br>
       operationId: TipoTerceroController.Post
       parameters:
       - in: body
@@ -1419,7 +1540,9 @@ paths:
     get:
       tags:
       - tipo_tercero
-      description: get TipoTercero by id
+      description: |-
+        get TipoTercero by id
+        <br>
       operationId: TipoTerceroController.Get One
       parameters:
       - in: path
@@ -1437,7 +1560,9 @@ paths:
     put:
       tags:
       - tipo_tercero
-      description: update the TipoTercero
+      description: |-
+        update the TipoTercero
+        <br>
       operationId: TipoTerceroController.Put
       parameters:
       - in: path
@@ -1461,7 +1586,9 @@ paths:
     delete:
       tags:
       - tipo_tercero
-      description: delete the TipoTercero
+      description: |-
+        delete the TipoTercero
+        <br>
       operationId: TipoTerceroController.Delete
       parameters:
       - in: path
@@ -1478,7 +1605,9 @@ paths:
     get:
       tags:
       - vinculacion
-      description: get Vinculacion
+      description: |-
+        get Vinculacion
+        <br>
       operationId: VinculacionController.Get All
       parameters:
       - in: query
@@ -1516,7 +1645,9 @@ paths:
     post:
       tags:
       - vinculacion
-      description: create Vinculacion
+      description: |-
+        create Vinculacion
+        <br>
       operationId: VinculacionController.Post
       parameters:
       - in: body
@@ -1534,7 +1665,9 @@ paths:
     get:
       tags:
       - vinculacion
-      description: get Vinculacion by id
+      description: |-
+        get Vinculacion by id
+        <br>
       operationId: VinculacionController.Get One
       parameters:
       - in: path
@@ -1552,7 +1685,9 @@ paths:
     put:
       tags:
       - vinculacion
-      description: update the Vinculacion
+      description: |-
+        update the Vinculacion
+        <br>
       operationId: VinculacionController.Put
       parameters:
       - in: path
@@ -1576,7 +1711,9 @@ paths:
     delete:
       tags:
       - vinculacion
-      description: delete the Vinculacion
+      description: |-
+        delete the Vinculacion
+        <br>
       operationId: VinculacionController.Delete
       parameters:
       - in: path
@@ -1593,8 +1730,9 @@ paths:
     get:
       tags:
       - vinculacion
-      description: Consulta en las tablas vinculcación, tercero y datos_identificacion
-        el string suministrado
+      description: |-
+        Consulta en las tablas vinculcación, tercero y datos_identificacion el string suministrado
+        <br>
       operationId: VinculacionController.GetAllTrVinculacionIdentificacion
       parameters:
       - in: query
@@ -1725,9 +1863,6 @@ definitions:
         $ref: '#/definitions/models.InfoComplementaria'
       TerceroId:
         $ref: '#/definitions/models.Tercero'
-  models.PostInformacionFamiliar:
-    title: PostInformacionFamiliar
-    type: object
   models.SeguridadSocialTercero:
     title: SeguridadSocialTercero
     type: object
@@ -1805,6 +1940,16 @@ definitions:
         $ref: '#/definitions/models.Tercero'
       TipoParentescoId:
         $ref: '#/definitions/models.TipoParentesco'
+  models.TerceroFamiliarConInfoComplementaria:
+    title: TerceroFamiliarConInfoComplementaria
+    type: object
+    properties:
+      Familiar:
+        $ref: '#/definitions/models.TerceroFamiliar'
+      InformacionContacto:
+        type: array
+        items:
+          $ref: '#/definitions/models.InfoComplementariaTercero'
   models.TerceroTipoTercero:
     title: TerceroTipoTercero
     type: object
@@ -1901,6 +2046,14 @@ definitions:
         format: int64
       Nombre:
         type: string
+  models.TrPostInformacionFamiliar:
+    title: TrPostInformacionFamiliar
+    type: object
+    properties:
+      Familiares:
+        type: array
+        items:
+          $ref: '#/definitions/models.TerceroFamiliarConInfoComplementaria'
   models.Vinculacion:
     title: Vinculacion
     type: object

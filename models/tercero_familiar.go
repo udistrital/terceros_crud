@@ -24,12 +24,12 @@ type TerceroFamiliar struct {
 
 type TerceroFamiliarConInfoComplementaria struct {
 	Familiar            *TerceroFamiliar
-	InformacionContacto *[]InfoComplementariaTercero
+	InformacionContacto []InfoComplementariaTercero
 }
 
 type TrPostInformacionFamiliar struct {
 	// Tercero_Familiar *Tercero
-	Familiares *[]TerceroFamiliarConInfoComplementaria
+	Familiares []TerceroFamiliarConInfoComplementaria
 }
 
 func (t *TerceroFamiliar) TableName() string {
@@ -51,11 +51,15 @@ func AddTerceroFamiliar(m *TerceroFamiliar) (id int64, err error) {
 // TrPostInformacionFamiliar transaction to insert all information
 // last inserted Id on success.
 func AddInformacionFamiliar(m *TrPostInformacionFamiliar) (id int64, err error) {
+	if m.Familiares == nil {
+		return 0, errors.New("Familiares is required")
+	}
+
 	o := orm.NewOrm()
 	err = o.Begin()
 
 	date := time_bogota.TiempoBogotaFormato()
-	for _, v := range *m.Familiares {
+	for _, v := range m.Familiares {
 
 		familiar := v.Familiar
 
@@ -88,7 +92,7 @@ func AddInformacionFamiliar(m *TrPostInformacionFamiliar) (id int64, err error) 
 			return
 		}
 
-		for _, dato := range *v.InformacionContacto {
+		for _, dato := range v.InformacionContacto {
 
 			dato.TerceroId.Id = familiar.TerceroFamiliarId.Id
 			dato.Activo = true
