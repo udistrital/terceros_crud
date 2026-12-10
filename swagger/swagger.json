@@ -1,9 +1,9 @@
 {
     "swagger": "2.0",
     "info": {
-        "title": "beego Test API",
-        "description": "beego has a very cool tools to autogenerate documents for your API",
-        "version": "1.0.0",
+        "title": "Terceros",
+        "description": "API CRUD de terceros\n",
+        "version": "v1",
         "termsOfService": "http://beego.me/",
         "contact": {
             "email": "astaxie@gmail.com"
@@ -20,7 +20,7 @@
                 "tags": [
                     "datos_identificacion"
                 ],
-                "description": "get DatosIdentificacion",
+                "description": "get DatosIdentificacion\n\u003cbr\u003e",
                 "operationId": "DatosIdentificacionController.Get All",
                 "parameters": [
                     {
@@ -76,7 +76,7 @@
                 "tags": [
                     "datos_identificacion"
                 ],
-                "description": "create DatosIdentificacion",
+                "description": "create DatosIdentificacion\n\u003cbr\u003e",
                 "operationId": "DatosIdentificacionController.Post",
                 "parameters": [
                     {
@@ -104,7 +104,7 @@
                 "tags": [
                     "datos_identificacion"
                 ],
-                "description": "get DatosIdentificacion by id",
+                "description": "get DatosIdentificacion by id\n\u003cbr\u003e",
                 "operationId": "DatosIdentificacionController.Get One",
                 "parameters": [
                     {
@@ -131,7 +131,7 @@
                 "tags": [
                     "datos_identificacion"
                 ],
-                "description": "update the DatosIdentificacion",
+                "description": "update the DatosIdentificacion\n\u003cbr\u003e",
                 "operationId": "DatosIdentificacionController.Put",
                 "parameters": [
                     {
@@ -167,7 +167,7 @@
                 "tags": [
                     "datos_identificacion"
                 ],
-                "description": "delete the DatosIdentificacion",
+                "description": "delete the DatosIdentificacion\n\u003cbr\u003e",
                 "operationId": "DatosIdentificacionController.Delete",
                 "parameters": [
                     {
@@ -193,7 +193,7 @@
                 "tags": [
                     "grupo_info_complementaria"
                 ],
-                "description": "get GrupoInfoComplementaria",
+                "description": "get GrupoInfoComplementaria\n\u003cbr\u003e",
                 "operationId": "GrupoInfoComplementariaController.Get All",
                 "parameters": [
                     {
@@ -249,7 +249,7 @@
                 "tags": [
                     "grupo_info_complementaria"
                 ],
-                "description": "create GrupoInfoComplementaria",
+                "description": "create GrupoInfoComplementaria\n\u003cbr\u003e",
                 "operationId": "GrupoInfoComplementariaController.Post",
                 "parameters": [
                     {
@@ -277,7 +277,7 @@
                 "tags": [
                     "grupo_info_complementaria"
                 ],
-                "description": "get GrupoInfoComplementaria by id",
+                "description": "get GrupoInfoComplementaria by id\n\u003cbr\u003e",
                 "operationId": "GrupoInfoComplementariaController.Get One",
                 "parameters": [
                     {
@@ -304,7 +304,7 @@
                 "tags": [
                     "grupo_info_complementaria"
                 ],
-                "description": "update the GrupoInfoComplementaria",
+                "description": "update the GrupoInfoComplementaria\n\u003cbr\u003e",
                 "operationId": "GrupoInfoComplementariaController.Put",
                 "parameters": [
                     {
@@ -340,7 +340,7 @@
                 "tags": [
                     "grupo_info_complementaria"
                 ],
-                "description": "delete the GrupoInfoComplementaria",
+                "description": "delete the GrupoInfoComplementaria\n\u003cbr\u003e",
                 "operationId": "GrupoInfoComplementariaController.Delete",
                 "parameters": [
                     {
@@ -366,7 +366,7 @@
                 "tags": [
                     "info_complementaria"
                 ],
-                "description": "get InfoComplementaria",
+                "description": "get InfoComplementaria\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaController.Get All",
                 "parameters": [
                     {
@@ -422,7 +422,7 @@
                 "tags": [
                     "info_complementaria"
                 ],
-                "description": "create InfoComplementaria",
+                "description": "create InfoComplementaria\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaController.Post",
                 "parameters": [
                     {
@@ -450,7 +450,7 @@
                 "tags": [
                     "info_complementaria"
                 ],
-                "description": "get InfoComplementaria by id",
+                "description": "get InfoComplementaria by id\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaController.Get One",
                 "parameters": [
                     {
@@ -477,7 +477,7 @@
                 "tags": [
                     "info_complementaria"
                 ],
-                "description": "update the InfoComplementaria",
+                "description": "update the InfoComplementaria\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaController.Put",
                 "parameters": [
                     {
@@ -513,7 +513,7 @@
                 "tags": [
                     "info_complementaria"
                 ],
-                "description": "delete the InfoComplementaria",
+                "description": "delete the InfoComplementaria\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaController.Delete",
                 "parameters": [
                     {
@@ -539,7 +539,7 @@
                 "tags": [
                     "info_complementaria_tercero"
                 ],
-                "description": "get InfoComplementariaTercero",
+                "description": "get InfoComplementariaTercero\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaTerceroController.Get All",
                 "parameters": [
                     {
@@ -595,7 +595,7 @@
                 "tags": [
                     "info_complementaria_tercero"
                 ],
-                "description": "create InfoComplementariaTercero",
+                "description": "create InfoComplementariaTercero\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaTerceroController.Post",
                 "parameters": [
                     {
@@ -623,7 +623,7 @@
                 "tags": [
                     "info_complementaria_tercero"
                 ],
-                "description": "create InfoComplementariaTercero Padre",
+                "description": "create InfoComplementariaTercero Padre\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaTerceroController.PostPadre",
                 "parameters": [
                     {
@@ -651,7 +651,7 @@
                 "tags": [
                     "info_complementaria_tercero"
                 ],
-                "description": "get InfoComplementariaTercero by id",
+                "description": "get InfoComplementariaTercero by id\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaTerceroController.Get One",
                 "parameters": [
                     {
@@ -678,7 +678,7 @@
                 "tags": [
                     "info_complementaria_tercero"
                 ],
-                "description": "update the InfoComplementariaTercero",
+                "description": "update the InfoComplementariaTercero\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaTerceroController.Put",
                 "parameters": [
                     {
@@ -714,7 +714,7 @@
                 "tags": [
                     "info_complementaria_tercero"
                 ],
-                "description": "delete the InfoComplementariaTercero",
+                "description": "delete the InfoComplementariaTercero\n\u003cbr\u003e",
                 "operationId": "InfoComplementariaTerceroController.Delete",
                 "parameters": [
                     {
@@ -740,7 +740,7 @@
                 "tags": [
                     "seguridad_social_tercero"
                 ],
-                "description": "get SeguridadSocialTercero",
+                "description": "get SeguridadSocialTercero\n\u003cbr\u003e",
                 "operationId": "SeguridadSocialTerceroController.Get All",
                 "parameters": [
                     {
@@ -796,7 +796,7 @@
                 "tags": [
                     "seguridad_social_tercero"
                 ],
-                "description": "create SeguridadSocialTercero",
+                "description": "create SeguridadSocialTercero\n\u003cbr\u003e",
                 "operationId": "SeguridadSocialTerceroController.Post",
                 "parameters": [
                     {
@@ -824,7 +824,7 @@
                 "tags": [
                     "seguridad_social_tercero"
                 ],
-                "description": "get SeguridadSocialTercero by id",
+                "description": "get SeguridadSocialTercero by id\n\u003cbr\u003e",
                 "operationId": "SeguridadSocialTerceroController.Get One",
                 "parameters": [
                     {
@@ -851,7 +851,7 @@
                 "tags": [
                     "seguridad_social_tercero"
                 ],
-                "description": "update the SeguridadSocialTercero",
+                "description": "update the SeguridadSocialTercero\n\u003cbr\u003e",
                 "operationId": "SeguridadSocialTerceroController.Put",
                 "parameters": [
                     {
@@ -887,7 +887,7 @@
                 "tags": [
                     "seguridad_social_tercero"
                 ],
-                "description": "delete the SeguridadSocialTercero",
+                "description": "delete the SeguridadSocialTercero\n\u003cbr\u003e",
                 "operationId": "SeguridadSocialTerceroController.Delete",
                 "parameters": [
                     {
@@ -913,7 +913,7 @@
                 "tags": [
                     "tercero"
                 ],
-                "description": "get Tercero",
+                "description": "get Tercero\n\u003cbr\u003e",
                 "operationId": "TerceroController.Get All",
                 "parameters": [
                     {
@@ -969,7 +969,7 @@
                 "tags": [
                     "tercero"
                 ],
-                "description": "create Tercero",
+                "description": "create Tercero\n\u003cbr\u003e",
                 "operationId": "TerceroController.Post",
                 "parameters": [
                     {
@@ -997,7 +997,7 @@
                 "tags": [
                     "tercero"
                 ],
-                "description": "Consulta en las tablas tercero y datos_identificacion el string suministrado",
+                "description": "Consulta en las tablas tercero y datos_identificacion el string suministrado\n\u003cbr\u003e",
                 "operationId": "TerceroController.GetAllTrTerceroIdentificacion",
                 "parameters": [
                     {
@@ -1036,8 +1036,8 @@
                 "tags": [
                     "tercero"
                 ],
-                "description": "Consulta en las tablas tercero y datos_identificacion el tercero indicado",
-                "operationId": "TerceroController.GetAllTrTerceroIdentificacion",
+                "description": "Consulta en las tablas tercero y datos_identificacion el tercero indicado\n\u003cbr\u003e",
+                "operationId": "TerceroController.GetTrIdentificacionTercero",
                 "parameters": [
                     {
                         "in": "path",
@@ -1065,7 +1065,7 @@
                 "tags": [
                     "tercero"
                 ],
-                "description": "get Tercero by id",
+                "description": "get Tercero by id\n\u003cbr\u003e",
                 "operationId": "TerceroController.Get One",
                 "parameters": [
                     {
@@ -1092,7 +1092,7 @@
                 "tags": [
                     "tercero"
                 ],
-                "description": "update the Tercero",
+                "description": "update the Tercero\n\u003cbr\u003e",
                 "operationId": "TerceroController.Put",
                 "parameters": [
                     {
@@ -1128,7 +1128,7 @@
                 "tags": [
                     "tercero"
                 ],
-                "description": "delete the Tercero",
+                "description": "delete the Tercero\n\u003cbr\u003e",
                 "operationId": "TerceroController.Delete",
                 "parameters": [
                     {
@@ -1154,7 +1154,7 @@
                 "tags": [
                     "tercero_familiar"
                 ],
-                "description": "get TerceroFamiliar",
+                "description": "get TerceroFamiliar\n\u003cbr\u003e",
                 "operationId": "TerceroFamiliarController.Get All",
                 "parameters": [
                     {
@@ -1210,7 +1210,7 @@
                 "tags": [
                     "tercero_familiar"
                 ],
-                "description": "create TerceroFamiliar",
+                "description": "create TerceroFamiliar\n\u003cbr\u003e",
                 "operationId": "TerceroFamiliarController.Post",
                 "parameters": [
                     {
@@ -1238,7 +1238,7 @@
                 "tags": [
                     "tercero_familiar"
                 ],
-                "description": "create PostInformacionFamiliar",
+                "description": "create PostInformacionFamiliar\n\u003cbr\u003e",
                 "operationId": "TerceroFamiliarController.PostInformacionFamiliar",
                 "parameters": [
                     {
@@ -1247,7 +1247,7 @@
                         "description": "body for PostInformacionFamiliar content",
                         "required": true,
                         "schema": {
-                            "$ref": "#/definitions/models.PostInformacionFamiliar"
+                            "$ref": "#/definitions/models.TrPostInformacionFamiliar"
                         }
                     }
                 ],
@@ -1266,7 +1266,7 @@
                 "tags": [
                     "tercero_familiar"
                 ],
-                "description": "get TerceroFamiliar by id",
+                "description": "get TerceroFamiliar by id\n\u003cbr\u003e",
                 "operationId": "TerceroFamiliarController.Get One",
                 "parameters": [
                     {
@@ -1293,7 +1293,7 @@
                 "tags": [
                     "tercero_familiar"
                 ],
-                "description": "update the TerceroFamiliar",
+                "description": "update the TerceroFamiliar\n\u003cbr\u003e",
                 "operationId": "TerceroFamiliarController.Put",
                 "parameters": [
                     {
@@ -1329,7 +1329,7 @@
                 "tags": [
                     "tercero_familiar"
                 ],
-                "description": "delete the TerceroFamiliar",
+                "description": "delete the TerceroFamiliar\n\u003cbr\u003e",
                 "operationId": "TerceroFamiliarController.Delete",
                 "parameters": [
                     {
@@ -1355,7 +1355,7 @@
                 "tags": [
                     "tercero_tipo_tercero"
                 ],
-                "description": "get TerceroTipoTercero",
+                "description": "get TerceroTipoTercero\n\u003cbr\u003e",
                 "operationId": "TerceroTipoTerceroController.Get All",
                 "parameters": [
                     {
@@ -1411,7 +1411,7 @@
                 "tags": [
                     "tercero_tipo_tercero"
                 ],
-                "description": "create TerceroTipoTercero",
+                "description": "create TerceroTipoTercero\n\u003cbr\u003e",
                 "operationId": "TerceroTipoTerceroController.Post",
                 "parameters": [
                     {
@@ -1439,7 +1439,7 @@
                 "tags": [
                     "tercero_tipo_tercero"
                 ],
-                "description": "get TerceroTipoTercero by id",
+                "description": "get TerceroTipoTercero by id\n\u003cbr\u003e",
                 "operationId": "TerceroTipoTerceroController.Get One",
                 "parameters": [
                     {
@@ -1466,7 +1466,7 @@
                 "tags": [
                     "tercero_tipo_tercero"
                 ],
-                "description": "update the TerceroTipoTercero",
+                "description": "update the TerceroTipoTercero\n\u003cbr\u003e",
                 "operationId": "TerceroTipoTerceroController.Put",
                 "parameters": [
                     {
@@ -1502,7 +1502,7 @@
                 "tags": [
                     "tercero_tipo_tercero"
                 ],
-                "description": "delete the TerceroTipoTercero",
+                "description": "delete the TerceroTipoTercero\n\u003cbr\u003e",
                 "operationId": "TerceroTipoTerceroController.Delete",
                 "parameters": [
                     {
@@ -1528,7 +1528,7 @@
                 "tags": [
                     "tipo_contribuyente"
                 ],
-                "description": "get TipoContribuyente",
+                "description": "get TipoContribuyente\n\u003cbr\u003e",
                 "operationId": "TipoContribuyenteController.Get All",
                 "parameters": [
                     {
@@ -1584,7 +1584,7 @@
                 "tags": [
                     "tipo_contribuyente"
                 ],
-                "description": "create TipoContribuyente",
+                "description": "create TipoContribuyente\n\u003cbr\u003e",
                 "operationId": "TipoContribuyenteController.Post",
                 "parameters": [
                     {
@@ -1612,7 +1612,7 @@
                 "tags": [
                     "tipo_contribuyente"
                 ],
-                "description": "get TipoContribuyente by id",
+                "description": "get TipoContribuyente by id\n\u003cbr\u003e",
                 "operationId": "TipoContribuyenteController.Get One",
                 "parameters": [
                     {
@@ -1639,7 +1639,7 @@
                 "tags": [
                     "tipo_contribuyente"
                 ],
-                "description": "update the TipoContribuyente",
+                "description": "update the TipoContribuyente\n\u003cbr\u003e",
                 "operationId": "TipoContribuyenteController.Put",
                 "parameters": [
                     {
@@ -1675,7 +1675,7 @@
                 "tags": [
                     "tipo_contribuyente"
                 ],
-                "description": "delete the TipoContribuyente",
+                "description": "delete the TipoContribuyente\n\u003cbr\u003e",
                 "operationId": "TipoContribuyenteController.Delete",
                 "parameters": [
                     {
@@ -1701,7 +1701,7 @@
                 "tags": [
                     "tipo_documento"
                 ],
-                "description": "get TipoDocumento",
+                "description": "get TipoDocumento\n\u003cbr\u003e",
                 "operationId": "TipoDocumentoController.Get All",
                 "parameters": [
                     {
@@ -1757,7 +1757,7 @@
                 "tags": [
                     "tipo_documento"
                 ],
-                "description": "create TipoDocumento",
+                "description": "create TipoDocumento\n\u003cbr\u003e",
                 "operationId": "TipoDocumentoController.Post",
                 "parameters": [
                     {
@@ -1785,7 +1785,7 @@
                 "tags": [
                     "tipo_documento"
                 ],
-                "description": "get TipoDocumento by id",
+                "description": "get TipoDocumento by id\n\u003cbr\u003e",
                 "operationId": "TipoDocumentoController.Get One",
                 "parameters": [
                     {
@@ -1812,7 +1812,7 @@
                 "tags": [
                     "tipo_documento"
                 ],
-                "description": "update the TipoDocumento",
+                "description": "update the TipoDocumento\n\u003cbr\u003e",
                 "operationId": "TipoDocumentoController.Put",
                 "parameters": [
                     {
@@ -1848,7 +1848,7 @@
                 "tags": [
                     "tipo_documento"
                 ],
-                "description": "delete the TipoDocumento",
+                "description": "delete the TipoDocumento\n\u003cbr\u003e",
                 "operationId": "TipoDocumentoController.Delete",
                 "parameters": [
                     {
@@ -1874,7 +1874,7 @@
                 "tags": [
                     "tipo_parentesco"
                 ],
-                "description": "get TipoParentesco",
+                "description": "get TipoParentesco\n\u003cbr\u003e",
                 "operationId": "TipoParentescoController.Get All",
                 "parameters": [
                     {
@@ -1930,7 +1930,7 @@
                 "tags": [
                     "tipo_parentesco"
                 ],
-                "description": "create TipoParentesco",
+                "description": "create TipoParentesco\n\u003cbr\u003e",
                 "operationId": "TipoParentescoController.Post",
                 "parameters": [
                     {
@@ -1958,7 +1958,7 @@
                 "tags": [
                     "tipo_parentesco"
                 ],
-                "description": "get TipoParentesco by id",
+                "description": "get TipoParentesco by id\n\u003cbr\u003e",
                 "operationId": "TipoParentescoController.Get One",
                 "parameters": [
                     {
@@ -1985,7 +1985,7 @@
                 "tags": [
                     "tipo_parentesco"
                 ],
-                "description": "update the TipoParentesco",
+                "description": "update the TipoParentesco\n\u003cbr\u003e",
                 "operationId": "TipoParentescoController.Put",
                 "parameters": [
                     {
@@ -2021,7 +2021,7 @@
                 "tags": [
                     "tipo_parentesco"
                 ],
-                "description": "delete the TipoParentesco",
+                "description": "delete the TipoParentesco\n\u003cbr\u003e",
                 "operationId": "TipoParentescoController.Delete",
                 "parameters": [
                     {
@@ -2047,7 +2047,7 @@
                 "tags": [
                     "tipo_tercero"
                 ],
-                "description": "get TipoTercero",
+                "description": "get TipoTercero\n\u003cbr\u003e",
                 "operationId": "TipoTerceroController.Get All",
                 "parameters": [
                     {
@@ -2103,7 +2103,7 @@
                 "tags": [
                     "tipo_tercero"
                 ],
-                "description": "create TipoTercero",
+                "description": "create TipoTercero\n\u003cbr\u003e",
                 "operationId": "TipoTerceroController.Post",
                 "parameters": [
                     {
@@ -2131,7 +2131,7 @@
                 "tags": [
                     "tipo_tercero"
                 ],
-                "description": "get TipoTercero by id",
+                "description": "get TipoTercero by id\n\u003cbr\u003e",
                 "operationId": "TipoTerceroController.Get One",
                 "parameters": [
                     {
@@ -2158,7 +2158,7 @@
                 "tags": [
                     "tipo_tercero"
                 ],
-                "description": "update the TipoTercero",
+                "description": "update the TipoTercero\n\u003cbr\u003e",
                 "operationId": "TipoTerceroController.Put",
                 "parameters": [
                     {
@@ -2194,7 +2194,7 @@
                 "tags": [
                     "tipo_tercero"
                 ],
-                "description": "delete the TipoTercero",
+                "description": "delete the TipoTercero\n\u003cbr\u003e",
                 "operationId": "TipoTerceroController.Delete",
                 "parameters": [
                     {
@@ -2220,7 +2220,7 @@
                 "tags": [
                     "vinculacion"
                 ],
-                "description": "get Vinculacion",
+                "description": "get Vinculacion\n\u003cbr\u003e",
                 "operationId": "VinculacionController.Get All",
                 "parameters": [
                     {
@@ -2276,7 +2276,7 @@
                 "tags": [
                     "vinculacion"
                 ],
-                "description": "create Vinculacion",
+                "description": "create Vinculacion\n\u003cbr\u003e",
                 "operationId": "VinculacionController.Post",
                 "parameters": [
                     {
@@ -2304,7 +2304,7 @@
                 "tags": [
                     "vinculacion"
                 ],
-                "description": "Consulta en las tablas vinculcación, tercero y datos_identificacion el string suministrado",
+                "description": "Consulta en las tablas vinculcación, tercero y datos_identificacion el string suministrado\n\u003cbr\u003e",
                 "operationId": "VinculacionController.GetAllTrVinculacionIdentificacion",
                 "parameters": [
                     {
@@ -2354,7 +2354,7 @@
                 "tags": [
                     "vinculacion"
                 ],
-                "description": "get Vinculacion by id",
+                "description": "get Vinculacion by id\n\u003cbr\u003e",
                 "operationId": "VinculacionController.Get One",
                 "parameters": [
                     {
@@ -2381,7 +2381,7 @@
                 "tags": [
                     "vinculacion"
                 ],
-                "description": "update the Vinculacion",
+                "description": "update the Vinculacion\n\u003cbr\u003e",
                 "operationId": "VinculacionController.Put",
                 "parameters": [
                     {
@@ -2417,7 +2417,7 @@
                 "tags": [
                     "vinculacion"
                 ],
-                "description": "delete the Vinculacion",
+                "description": "delete the Vinculacion\n\u003cbr\u003e",
                 "operationId": "VinculacionController.Delete",
                 "parameters": [
                     {
@@ -2587,10 +2587,6 @@
                 }
             }
         },
-        "models.PostInformacionFamiliar": {
-            "title": "PostInformacionFamiliar",
-            "type": "object"
-        },
         "models.SeguridadSocialTercero": {
             "title": "SeguridadSocialTercero",
             "type": "object",
@@ -2700,6 +2696,21 @@
                 },
                 "TipoParentescoId": {
                     "$ref": "#/definitions/models.TipoParentesco"
+                }
+            }
+        },
+        "models.TerceroFamiliarConInfoComplementaria": {
+            "title": "TerceroFamiliarConInfoComplementaria",
+            "type": "object",
+            "properties": {
+                "Familiar": {
+                    "$ref": "#/definitions/models.TerceroFamiliar"
+                },
+                "InformacionContacto": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/models.InfoComplementariaTercero"
+                    }
                 }
             }
         },
@@ -2841,6 +2852,18 @@
                 },
                 "Nombre": {
                     "type": "string"
+                }
+            }
+        },
+        "models.TrPostInformacionFamiliar": {
+            "title": "TrPostInformacionFamiliar",
+            "type": "object",
+            "properties": {
+                "Familiares": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/models.TerceroFamiliarConInfoComplementaria"
+                    }
                 }
             }
         },
